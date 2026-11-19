@@ -1,0 +1,48 @@
+[content]
+
+Heading-1:
+Cleanings
+
+Text-1:
+Our hygienists are the best in town. You'll love that "fresh from the dentist" feeling!
+
+Heading-2:
+A healthy smile starts with regular care
+
+list-1:
+- Visit the dentist at least twice a year, or more often if your dental hygienist deems it necessary.
+- Regular cleanings and dental exams give you the best chance of detecting early decay and disease that you may or may not feel.
+- Brush at least twice a day, once in the morning and once in the evening before bed.
+- Floss at least once per day.
+
+Heading-2:
+What to expect from your cleaning
+
+Text-2:
+Our team is dedicated to providing excellent patient-centered dentistry in a caring and professional manner. If you have questions about home care, we are happy to help.
+
+faq-1:
+How often should I visit a dentist?
+You should visit the dentist at least twice a year, or more often if your dental hygienist deems it necessary.
+
+faq-2:
+How often should I brush & floss?
+You should brush your teeth at least twice a day, once in the morning and once in the evening before bed. You should also floss at least once per day.
+
+related: dental-exams-x-rays, fillings, crowns-bridges-veneers
+
+[informations]
+
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+
+[base-artefacts]
+
+- html: <article>, <h2>, <ul>, <li>, <blockquote>, <a>
+- React: ServiceHero, BenefitList, FaqAccordion, RelatedServices, BookingCard
+
+[build-plan]
+
+Create a calm preventive-care page with a large service hero, a four-point care rhythm list, a quote panel and an FAQ accordion limited to the authentic cleaning/home-care questions. Include a sticky booking card on desktop and related-service cards.

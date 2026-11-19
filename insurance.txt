@@ -1,0 +1,42 @@
+[content]
+
+Heading-1:
+Insurance & billing
+
+Text-1:
+Currently, we are providers for Delta Dental Insurance. If you have different insurance, we are happy to submit your bill to them.
+
+Heading-2:
+What to know before your visit
+
+list-1:
+- We are providers for Delta Dental Insurance.
+- If you have different insurance, we are happy to submit your bill to them.
+- Contact us for more information about your coverage.
+- Our team is dedicated to providing excellent patient-centered dentistry in a caring and professional manner.
+
+Heading-2:
+Questions about your coverage?
+
+Text-2:
+Call (307) 742-2328 or email mcphersondental@gmail.com with your insurance question. We will help you understand the next step.
+
+cta-1: Contact us
+cta-2: Request An Appointment
+
+[informations]
+
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+insurance: Delta Dental Insurance
+
+[base-artefacts]
+
+- html: <article>, <h2>, <ul>, <li>, <a>
+- React: PageHero, InsuranceCard, CoverageList, FaqAccordion, ContactCta
+
+[build-plan]
+
+Create a short, transparent insurance page centered on the Delta Dental provider fact and the offer to submit a bill to other insurers. Do not invent in-network lists, financing plans, or payment methods. Add an insurance FAQ accordion using the authentic answer and a direct contact card.

@@ -1,0 +1,47 @@
+[content]
+
+Heading-1:
+Our office
+
+Text-1:
+Warm colors and Wyoming decor make our office a welcoming place for you and your family.
+
+office-feature-1:
+Latest In Technology
+We make sure that our equipment is optimized for diagnosis and long-lasting treatment.
+photo-1: `site/assets/images/xrayMachine2.jpg`
+
+office-feature-2:
+Modern Comfortable Design
+Warm colors and Wyoming decor make our office a welcoming place for you and your family.
+photo-2: `site/assets/images/waiting_room_2.jpg`
+
+office-feature-3:
+Full OSHA Compliance
+We take your safety seriously. We adhere to all rules and guidelines that are created to do so.
+photo-3: `site/assets/images/sterilize.jpg`
+
+photo-gallery-1: `site/assets/images/xrayMachine2.jpg`, `site/assets/images/waiting_room_2.jpg`, `site/assets/images/sterilize.jpg`
+
+Heading-2:
+Visit us in Laramie
+
+Text-2:
+1255 N. 15th Street, Laramie, Wyoming. Open Mon-Fri, 8-12 and 1-5. Call (307) 742-2328 or email mcphersondental@gmail.com.
+
+[informations]
+
+address: 1255 N. 15th Street
+city: Laramie, Wyoming
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+
+[base-artefacts]
+
+- html: <h2>, <figure>, <img>, <figcaption>, <address>, <a>
+- React: PageHero, OfficeFeatureCard, GalleryLightbox, MapCard, CtaBand
+
+[build-plan]
+
+Make the office page visual and tactile: three large feature panels with photos, a filterable/lightbox gallery with keyboard navigation, and a visit card with address, hours, phone, email and a directions link. Avoid inventing amenities, parking details, or accessibility claims that are not on the old site.

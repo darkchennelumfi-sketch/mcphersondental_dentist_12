@@ -1,0 +1,53 @@
+[content]
+
+Heading-1:
+Meet your Laramie dental team
+
+Text-1:
+The quality, expertise, and professionalism of the office is well known in town. If you long for a dentist and crew that can put you at ease, you have come to the right place!
+
+profile-1:
+Dr. John McPherson — Dentist
+John McPherson has been practicing in Laramie since 2004. Patients describe him as professional, trustworthy, and up-to-date with all new procedures.
+
+quote-1:
+"Dr. McPherson is very professional and I was extremely satisfied with my visits. I believe he is trustworthy, and up-to-date with all new procedures. I would highly recommend him."
+— Carolyn Paulekas
+
+profile-2:
+Tanna — Dental Hygienist
+Our hygienists are the best in town. Tanna is named by patients for doing an amazing job keeping teeth clean and being as gentle as possible.
+
+quote-2:
+"My hygienist, Tanna, is wonderful. She does an amazing job keeping my teeth clean and is as gentle as possible. Something I really appreciate, especially with my teeth being extra sensitive."
+— Tessa Satake
+
+profile-3:
+Our front office and clinical team
+Friendly and caring staff taking care of your needs. We are dedicated to providing excellent patient-centered dentistry in a caring and professional manner.
+
+Heading-2:
+Join our dental family
+
+Text-2:
+We are committed to education and state of the art technologies that enable us to provide dental care for each patient in the same way we would treat our families.
+
+photo-section-1: `site/assets/images/people.jpg`, `site/assets/images/cuteKid.jpg`
+
+[informations]
+
+dentist: Dr. John McPherson
+hygienist: Tanna
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+
+[base-artefacts]
+
+- html: <h2>, <article>, <blockquote>, <img>, <ul>, <li>
+- React: PageHero, TeamCard, QuoteCard, CtaBand
+
+[build-plan]
+
+Build a warm team page with one large dentist feature card and supporting cards for hygiene and front-office care. Use real patient words as pull-quotes rather than inventing biographies, credentials, or headshots. If no authentic team portrait exists, use the community photography and a letter-monogram avatar. Add a "join our dental family" CTA.

@@ -1,0 +1,60 @@
+[content]
+
+Heading-1:
+New patients
+
+Text-1:
+Welcome to your hometown Laramie Wyoming dentist. John McPherson has been practicing in Laramie since 2004, and the quality, expertise, and professionalism of the office is well known in town. If you long for a dentist and crew that can put you at ease, you have come to the right place!
+
+Heading-2:
+What to expect
+
+Text-2:
+We want every visit to feel personal. Our team is dedicated to providing excellent patient-centered dentistry in a caring and professional manner, with treatment options so you can make the best choice for you.
+
+list-1:
+- Personalized care with your comfort in mind
+- Treatment options so you can make the best choice for you
+- Friendly and caring staff taking care of your needs
+- Evidence based practice with the latest technology
+
+Heading-2:
+Children are welcome
+
+Text-3:
+We sure do! We love kids. We usually start seeing children at age 3. We want your kids to have a positive dental experience, so we start with a "happy visit" where we introduce them to their dentist and dental hygienist. A "no pressure" first appointment. If they are loving the experience, we will proceed with cleaning and polishing.
+
+Heading-2:
+Insurance
+
+Text-4:
+Currently, we are providers for Delta Dental Insurance. If you have different insurance, we are happy to submit your bill to them. Contact us for more information.
+
+Heading-2:
+Your first appointment
+
+Text-5:
+Call (307) 742-2328, email mcphersondental@gmail.com, or request an appointment online. We are open Mon-Fri, 8-12 and 1-5 at 1255 N. 15th Street, Laramie, Wyoming.
+
+cta-1: Request An Appointment
+cta-2: Ask Us A Question
+
+photo-section-1: `site/assets/images/cuteKid.jpg`, `site/assets/images/waiting_room_2.jpg`
+
+[informations]
+
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+insurance: Delta Dental Insurance
+children_start_age: 3
+
+[base-artefacts]
+
+- html: <article>, <h2>, <ul>, <li>, <img>, <a>
+- React: PageHero, WelcomePanel, FirstVisitSteps, KidsPanel, InsuranceCard, BookingCta
+
+[build-plan]
+
+Design a reassuring onboarding page: a welcome hero, a four-point comfort list, a dedicated "happy visit" children panel, a Delta Dental insurance card, and a clear three-way contact choice (call, email, request appointment). Do not invent new-patient paperwork requirements or a first-visit checklist that the old site does not state.

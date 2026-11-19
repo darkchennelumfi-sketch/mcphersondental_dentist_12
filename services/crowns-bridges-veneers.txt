@@ -1,0 +1,51 @@
+[content]
+
+Heading-1:
+Crowns, Bridges & Veneers
+
+Text-1:
+For patients that have chipped, damaged, missing or discolored teeth, we want to help you get the beautiful smile you deserve.
+
+Heading-2:
+Same Visit Crowns
+
+Text-2:
+Ask our team whether a same visit crown is right for you.
+
+Heading-2:
+A confident smile, restored
+
+list-1:
+- For chipped teeth
+- For damaged teeth
+- For missing teeth
+- For discolored teeth
+
+Text-3:
+We do several procedures that can help with your smile, including whitening, crowns and veneers. You can get a free Smile Makeover consultation.
+
+faq-1:
+Do you do cosmetic Dentistry?
+Yes! We do several procedures that can help with your smile, including whitening, crowns and veneers. You can get a free Smile Makeover consultation.
+
+faq-2:
+How often should I visit a dentist?
+You should visit the dentist at least twice a year, or more often if your dental hygienist deems it necessary.
+
+related: whitening, smile-makeover, suresmile-aligners
+
+[informations]
+
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+
+[base-artefacts]
+
+- html: <article>, <h2>, <ul>, <li>, <blockquote>, <a>
+- React: ServiceHero, SmileConcernGrid, SameVisitCrownsPanel, FaqAccordion, RelatedServices, BookingCard
+
+[build-plan]
+
+Make this the most visual restorative/cosmetic page: a split hero with a smiling portrait, a four-tile concern grid (chipped, damaged, missing, discolored), a dedicated #crowns section for Same Visit Crowns, and a free Smile Makeover consultation CTA. Do not promise timelines, materials, or outcomes beyond the source text.

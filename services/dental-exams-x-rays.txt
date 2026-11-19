@@ -1,0 +1,44 @@
+[content]
+
+Heading-1:
+Dental Exams & X-Rays
+
+Text-1:
+Regular cleanings & dental exams ensures the best chance of detecting early decay and disease that you may or may not feel. Catching these conditions early can help control them before they get worse.
+
+Heading-2:
+Diagnostics built around early detection
+
+list-1:
+- Visit the dentist at least twice a year, or more often if your dental hygienist deems it necessary.
+- Getting regular cleanings and dental exams gives you the best chance of detecting early decay and disease.
+- Our equipment is optimized for diagnosis and long-lasting treatment.
+- Catching conditions early can help control them before they get worse.
+
+Heading-2:
+What to expect
+
+Text-2:
+Our team is dedicated to providing excellent patient-centered dentistry in a caring and professional manner. We are committed to education and state of the art technologies.
+
+faq-1:
+How often should I visit a dentist?
+You should visit the dentist at least twice a year, or more often if your dental hygienist deems it necessary. Getting regular cleanings & dental exams ensures the best chance of detecting early decay and disease that you may or may not feel.
+
+related: cleanings, fillings, extractions
+
+[informations]
+
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+
+[base-artefacts]
+
+- html: <article>, <h2>, <ul>, <li>, <img>, <a>
+- React: ServiceHero, BenefitList, TechnologyPanel, FaqAccordion, RelatedServices, BookingCard
+
+[build-plan]
+
+Build a technology-forward diagnostics page: use the x-ray machine photo, a two-column list of preventive facts, a small "at least twice a year" callout, and a related-services rail. Do not describe specific x-ray equipment models or radiation details that are not in the old content.

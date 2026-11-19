@@ -1,0 +1,180 @@
+[content]
+
+Heading-1:
+Welcome to John McPherson Dental, your trusted Laramie dentist.
+
+Text-1:
+Creating beautiful smiles for you and your family!
+
+text-2:
+Schedule your visit today!
+
+phone-cta: (307) 742-2328
+cta-1: Request An Appointment
+
+Heading-2:
+Join Our Dental Family
+
+Text-3:
+Welcome to your hometown Laramie Wyoming dentist. John McPherson has been practicing in Laramie since 2004, and the quality, expertise, and professionalism of the office is well known in town. If you long for a dentist and crew that can put you at ease, you have come to the right place!
+
+Heading-3:
+Helping You Achieve Success
+
+list-1:
+- Personalized care with your comfort in mind
+- Treatment options so you can make the best choice for you
+- Friendly and caring staff taking care of your needs
+- Evidence based practice with the latest technology
+
+Heading-2:
+Dental Services
+
+Text-4:
+We provide personalized care and several dental treatment options with your comfort in mind.
+
+service-card-1:
+Cleanings — Our hygienists are the best in town. You'll love that "fresh from the dentist" feeling!
+
+service-card-2:
+Fillings — When treating a cavity, our doctors will remove the decayed portion of the tooth and fill it with another substance.
+
+service-card-3:
+Extractions — A dental extraction is a procedure to remove a tooth from the mouth. This is most commonly required if a tooth is damaged beyond repair.
+
+service-card-4:
+Crowns, Bridges, Veneers — For patients that have chipped, damaged, missing or discolored teeth, we want to help you get the beautiful smile you deserve.
+
+cta-2: All Services
+cta-3: Learn More
+
+Heading-2:
+Frequently Asked Questions
+
+Text-5:
+Do you have questions about our processes? Or about procedures? Maybe you have questions about home care or care of children. If we don't answer your question to the right, please send us an email by clicking on the button below.
+
+faq-1:
+How often should I visit a dentist?
+You should visit the dentist at least twice a year, or more often if your dental hygienist deems it necessary. Getting regular cleanings & dental exams ensures the best chance of detecting early decay and disease that you may or may not feel. Catching these conditions early can help control them before they get worse.
+
+faq-2:
+How often should I brush & floss?
+You should brush your teeth at least twice a day, once in the morning and once in the evening before bed. You should also floss at least once per day.
+
+faq-3:
+What is periodontal disease?
+Periodontal or gum disease is an infection in the gum and bone that hold your teeth in place. Gum disease typically occurs when plaque builds up on the teeth and hardens, often due to poor brushing and flossing habits. The early stage of periodontal disease is when the gums become red and swollen, known as gingivitis. As the disease progresses, the gums can begin to bleed and gum recession will occur and eventually tooth loss.
+
+faq-4:
+Do you do cosmetic Dentistry?
+Yes! We do several procedures that can help with your smile, including whitening, crowns and veneers. You can get a free Smile Makeover consultation.
+
+faq-5:
+What insurance do you take?
+Currently, we are providers for Delta Dental Insurance. If you have different insurance, we are happy to submit your bill to them. Contact us for more information.
+
+faq-6:
+Do you see children?
+We sure do! We love kids. We usually start seeing children at age 3. We want your kids to have a positive dental experience, so we start with a "happy visit" where we introduce them to their dentist and dental hygienist. A "no pressure" first appointment. If they are loving the experience, we will proceed with cleaning and polishing.
+
+cta-4: Ask Us A Question
+cta-5: Check it out.
+
+Heading-2:
+About Us
+
+Text-6:
+Our mission is to establish relationships with patients of all ages that build trust to provide comprehensive, quality, and comfortable dental care. Our team is dedicated to providing excellent patient-centered dentistry in a caring and professional manner. We are committed to education and state of the art technologies that enable us to provide dental care for each patient in the same way we would treat our families.
+
+cta-6: More About Us
+
+Heading-2:
+Testimonials
+
+testimonial-1:
+Dr. McPherson is very professional and I was extremely satisfied with my visits. I believe he is trustworthy, and up-to-date with all new procedures. I would highly recommend him.
+— Carolyn Paulekas
+
+testimonial-2:
+Ditched my last dentist, interviewed every dentist in Laramie, chose McPherson and glad I did. Impressed by the service, knowledge, and humanity of the staff. Found out later that my girlfriend and friends go here too!
+— Tad Meister
+
+testimonial-3:
+My hygienist, Tanna, is wonderful. She does an amazing job keeping my teeth clean and is as gentle as possible. Something I really appreciate, especially with my teeth being extra sensitive. Dr. McPherson is a great dentist, highly recommend the whole office.
+— Tessa Satake
+
+cta-7: More Testimonials
+
+Heading-2:
+Our Office
+
+office-feature-1:
+Latest In Technology — We make sure that our equipment is optimized for diagnosis and long-lasting treatment.
+photo-1: `site/assets/images/xrayMachine2.jpg`
+cta-8: Read More
+
+office-feature-2:
+Modern Comfortable Design — Warm colors and Wyoming decor make our office a welcoming place for you and your family.
+photo-2: `site/assets/images/waiting_room_2.jpg`
+cta-9: Read More
+
+office-feature-3:
+Full OSHA Compliance — We take your safety seriously. We adhere to all rules and guidelines that are created to do so.
+photo-3: `site/assets/images/sterilize.jpg`
+cta-10: Read More
+
+Heading-2:
+Don't Wait Any Longer. Start Getting the Dental Care You Deserve.
+
+form-1:
+Email Address
+Full Name
+Phone Number
+Message
+button: Send Message
+
+photo-section-1: `site/assets/images/HappyOlderCouple2.jpg`, `site/assets/images/cuteKid.jpg`, `site/assets/images/people.jpg`
+
+[media]
+
+photos:
+"site/assets/images/logoWhite.png"
+"site/assets/images/HappyOlderCouple2.jpg"
+"site/assets/images/cuteKid.jpg"
+"site/assets/images/people.jpg"
+"site/assets/images/waiting_room_2.jpg"
+"site/assets/images/xrayMachine2.jpg"
+"site/assets/images/sterilize.jpg"
+"site/assets/images/cropped-tooth-270x270.png"
+"site/assets/images/elements2-1.png"
+"site/assets/images/elements2-2.png"
+"site/assets/images/elements2-3.png"
+"site/assets/images/john-mcpherson-dental-Google-Search-2020-09-07-07-14-21.png"
+
+[informations]
+
+business_name: John McPherson Dental
+tagline: Your Laramie, Wyoming Dentist
+url: https://johnrmcphersondds.com/
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street
+city: Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+practicing_since: 2004
+insurance: Delta Dental Insurance
+facebook: https://www.facebook.com/JohnRMcPhersonDDS
+instagram: https://www.instagram.com/drjohnmcpherson/
+linkedin: https://www.linkedin.com/company/john-r.-mcpherson-d.d.s.-p.c.
+scheduling: https://www.smilereminder.com/sr/schedule/anon.do?id=77f41c0763e407dc
+
+[base-artefacts]
+
+- html: <h1>, <h2>, <h3>, <p>, <ul>, <li>, <blockquote>, <form>, <img>, <a>
+- WordPress/Divi: hero, service grid, FAQ accordion, testimonial slider, office cards, contact form, sticky header, footer
+- React: Hero, StatStrip, ServiceCard, FeatureList, TestimonialCarousel, FaqAccordion, OfficeCard, ContactForm, StickyHeader, Footer
+
+[build-plan]
+
+Design the homepage as the brand flagship: full-bleed editorial hero with arched photography, glass hours card, trust strip built from authentic numbers (2004, 2x, 1x, 3), service preview cards, four differentiators, auto-advancing testimonial carousel, office gallery, FAQ accordion, and a strong appointment CTA. Keep the business facts exact. Replace every static list with an interactive equivalent where it improves use: carousel for testimonials, accordion for FAQ, animated counters for the trust strip, lightbox for office photos. Use the new alpine/evergreen + warm ivory identity; never copy the old burgundy/blue Divi layout. Respect prefers-reduced-motion.

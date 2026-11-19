@@ -1,0 +1,48 @@
+[content]
+
+Heading-1:
+About John McPherson Dental
+
+Text-1:
+Welcome to your hometown Laramie Wyoming dentist. John McPherson has been practicing in Laramie since 2004, and the quality, expertise, and professionalism of the office is well known in town. If you long for a dentist and crew that can put you at ease, you have come to the right place!
+
+Heading-2:
+Our mission
+
+Text-2:
+Our mission is to establish relationships with patients of all ages that build trust to provide comprehensive, quality, and comfortable dental care. Our team is dedicated to providing excellent patient-centered dentistry in a caring and professional manner. We are committed to education and state of the art technologies that enable us to provide dental care for each patient in the same way we would treat our families.
+
+Heading-2:
+What you can expect
+
+list-1:
+- Personalized care with your comfort in mind
+- Treatment options so you can make the best choice for you
+- Friendly and caring staff taking care of your needs
+- Evidence based practice with the latest technology
+
+Heading-2:
+Why Laramie chooses us
+
+Text-3:
+If you long for a dentist and crew that can put you at ease, you have come to the right place! The quality, expertise, and professionalism of the office is well known in town.
+
+photo-section-1: `site/assets/images/people.jpg`, `site/assets/images/HappyOlderCouple2.jpg`
+
+[informations]
+
+business_name: John McPherson Dental
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+practicing_since: 2004
+
+[base-artefacts]
+
+- html: <article>, <h2>, <blockquote>, <ul>, <li>, <img>
+- React: PageHero, MissionPanel, ValueGrid, ImageCollage, CtaBand
+
+[build-plan]
+
+Create an editorial about page: a split hero with a portrait/community image, a large pull-quote for the mission, a timeline-style "since 2004" block, and a four-value grid. Include a CTA to meet the team and a second CTA to book. Do not add awards, credentials, or history that the old site does not state.

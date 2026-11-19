@@ -1,0 +1,45 @@
+[content]
+
+Heading-1:
+Patient testimonials
+
+Text-1:
+Real words from people who trust John McPherson Dental with their smiles.
+
+testimonial-1:
+Dr. McPherson is very professional and I was extremely satisfied with my visits. I believe he is trustworthy, and up-to-date with all new procedures. I would highly recommend him.
+— Carolyn Paulekas
+
+testimonial-2:
+Ditched my last dentist, interviewed every dentist in Laramie, chose McPherson and glad I did. Impressed by the service, knowledge, and humanity of the staff. Found out later that my girlfriend and friends go here too!
+— Tad Meister
+
+testimonial-3:
+My hygienist, Tanna, is wonderful. She does an amazing job keeping my teeth clean and is as gentle as possible. Something I really appreciate, especially with my teeth being extra sensitive. Dr. McPherson is a great dentist, highly recommend the whole office.
+— Tessa Satake
+
+cta-1: More Testimonials
+external-1: https://www.google.com/search?q=john+mcpherson+dental&oq=john+mcpherson+dental&aqs=chrome..69i57j69i64j69i60l3j69i64.7335j0j4&sourceid=chrome&ie=UTF-8#lrd=0x8768905d91bad65b:0x286182c5ca48b5e7,1,,,
+
+Heading-2:
+Your story could be next
+
+Text-2:
+Join our dental family and experience personalized care with your comfort in mind. Request an appointment or call (307) 742-2328.
+
+[informations]
+
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+review_link: Google reviews
+
+[base-artefacts]
+
+- html: <blockquote>, <figure>, <figcaption>, <h2>, <a>
+- React: PageHero, TestimonialCarousel, ReviewCard, GoogleReviewCta, BookingBand
+
+[build-plan]
+
+Turn the static quotes into an accessible auto-advancing carousel with previous/next controls, keyboard navigation, pause on hover/focus, and reduced-motion support. Keep the three quotes verbatim and credit the reviewers by name. Add a link to the old site's Google review URL.

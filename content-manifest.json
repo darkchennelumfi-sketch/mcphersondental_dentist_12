@@ -1,0 +1,469 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "John McPherson Dental | Laramie Dentist | Family & Cosmetic Dentistry",
+      "headings": [
+        "Welcome to John McPherson Dental, your trusted Laramie dentist.",
+        "Join Our Dental Family",
+        "Dental Services",
+        "Frequently Asked Questions",
+        "Testimonials",
+        "Our Office"
+      ],
+      "sections": [
+        "hero",
+        "trust",
+        "welcome",
+        "services",
+        "faq",
+        "testimonials",
+        "office",
+        "appointment"
+      ]
+    },
+    {
+      "path": "/about",
+      "title": "About John McPherson Dental",
+      "headings": [
+        "About John McPherson Dental",
+        "Our mission",
+        "What you can expect",
+        "Why Laramie chooses us"
+      ],
+      "sections": [
+        "hero",
+        "mission",
+        "values",
+        "story",
+        "cta"
+      ]
+    },
+    {
+      "path": "/our-team",
+      "title": "Meet your Laramie dental team",
+      "headings": [
+        "Meet your Laramie dental team",
+        "Dr. John McPherson",
+        "Tanna",
+        "Our front office and clinical team",
+        "Join our dental family"
+      ],
+      "sections": [
+        "hero",
+        "team",
+        "quotes",
+        "cta"
+      ]
+    },
+    {
+      "path": "/our-office",
+      "title": "Our office",
+      "headings": [
+        "Our office",
+        "Latest In Technology",
+        "Modern Comfortable Design",
+        "Full OSHA Compliance",
+        "Visit us in Laramie"
+      ],
+      "sections": [
+        "hero",
+        "features",
+        "gallery",
+        "visit"
+      ]
+    },
+    {
+      "path": "/services",
+      "title": "Dental services in Laramie",
+      "headings": [
+        "Dental services in Laramie",
+        "Cleanings",
+        "Dental Exams & X-Rays",
+        "Fillings",
+        "Extractions",
+        "Crowns, Bridges & Veneers",
+        "Whitening",
+        "Smile Makeover",
+        "SureSmile Aligners"
+      ],
+      "sections": [
+        "hero",
+        "filter",
+        "services",
+        "cta"
+      ]
+    },
+    {
+      "path": "/services/cleanings",
+      "title": "Cleanings | John McPherson Dental",
+      "headings": [
+        "Cleanings",
+        "A healthy smile starts with regular care",
+        "What to expect from your cleaning"
+      ],
+      "sections": [
+        "hero",
+        "benefits",
+        "faq",
+        "related"
+      ]
+    },
+    {
+      "path": "/services/dental-exams-x-rays",
+      "title": "Dental Exams & X-Rays | John McPherson Dental",
+      "headings": [
+        "Dental Exams & X-Rays",
+        "Diagnostics built around early detection",
+        "What to expect"
+      ],
+      "sections": [
+        "hero",
+        "benefits",
+        "technology",
+        "faq",
+        "related"
+      ]
+    },
+    {
+      "path": "/services/fillings",
+      "title": "Fillings | John McPherson Dental",
+      "headings": [
+        "Fillings",
+        "Treating a cavity with care",
+        "Questions about fillings?"
+      ],
+      "sections": [
+        "hero",
+        "steps",
+        "faq",
+        "related"
+      ]
+    },
+    {
+      "path": "/services/extractions",
+      "title": "Extractions | John McPherson Dental",
+      "headings": [
+        "Extractions",
+        "When an extraction may be needed",
+        "What happens next"
+      ],
+      "sections": [
+        "hero",
+        "when",
+        "faq",
+        "related"
+      ]
+    },
+    {
+      "path": "/services/crowns-bridges-veneers",
+      "title": "Crowns, Bridges & Veneers | John McPherson Dental",
+      "headings": [
+        "Crowns, Bridges & Veneers",
+        "Same Visit Crowns",
+        "A confident smile, restored"
+      ],
+      "sections": [
+        "hero",
+        "concerns",
+        "crowns",
+        "faq",
+        "related"
+      ]
+    },
+    {
+      "path": "/services/whitening",
+      "title": "Whitening | John McPherson Dental",
+      "headings": [
+        "Whitening",
+        "A brighter smile, your way",
+        "Ready to talk about your smile?"
+      ],
+      "sections": [
+        "hero",
+        "benefits",
+        "faq",
+        "related"
+      ]
+    },
+    {
+      "path": "/services/smile-makeover",
+      "title": "Smile Makeover | John McPherson Dental",
+      "headings": [
+        "Smile Makeover",
+        "A plan built around your smile",
+        "Start with a conversation"
+      ],
+      "sections": [
+        "hero",
+        "consultation",
+        "options",
+        "faq",
+        "related"
+      ]
+    },
+    {
+      "path": "/services/suresmile-aligners",
+      "title": "SureSmile Aligners | John McPherson Dental",
+      "headings": [
+        "SureSmile Aligners",
+        "A clear option to discuss with your dentist",
+        "Questions about aligners?"
+      ],
+      "sections": [
+        "hero",
+        "benefits",
+        "faq",
+        "related"
+      ]
+    },
+    {
+      "path": "/new-patients",
+      "title": "New Patients | John McPherson Dental",
+      "headings": [
+        "New patients",
+        "What to expect",
+        "Children are welcome",
+        "Insurance",
+        "Your first appointment"
+      ],
+      "sections": [
+        "hero",
+        "welcome",
+        "children",
+        "insurance",
+        "cta"
+      ]
+    },
+    {
+      "path": "/testimonials",
+      "title": "Patient testimonials | John McPherson Dental",
+      "headings": [
+        "Patient testimonials",
+        "Your story could be next"
+      ],
+      "sections": [
+        "hero",
+        "carousel",
+        "google",
+        "cta"
+      ]
+    },
+    {
+      "path": "/education",
+      "title": "Dental education | John McPherson Dental",
+      "headings": [
+        "Dental education",
+        "Common questions, answered",
+        "Archives",
+        "Categories"
+      ],
+      "sections": [
+        "hero",
+        "search",
+        "answers",
+        "archive",
+        "cta"
+      ]
+    },
+    {
+      "path": "/contact-us",
+      "title": "Contact us | John McPherson Dental",
+      "headings": [
+        "Contact us",
+        "Visit us"
+      ],
+      "sections": [
+        "hero",
+        "form",
+        "visit",
+        "map"
+      ]
+    },
+    {
+      "path": "/faq",
+      "title": "Frequently asked questions | John McPherson Dental",
+      "headings": [
+        "Frequently asked questions",
+        "Common questions, answered"
+      ],
+      "sections": [
+        "hero",
+        "faq",
+        "ask"
+      ]
+    },
+    {
+      "path": "/appointments",
+      "title": "Request an appointment | John McPherson Dental",
+      "headings": [
+        "Request an appointment",
+        "What brings you in?",
+        "Preferred time",
+        "Your details"
+      ],
+      "sections": [
+        "hero",
+        "form",
+        "fallback"
+      ]
+    },
+    {
+      "path": "/insurance",
+      "title": "Insurance & billing | John McPherson Dental",
+      "headings": [
+        "Insurance & billing",
+        "What to know before your visit",
+        "Questions about your coverage?"
+      ],
+      "sections": [
+        "hero",
+        "coverage",
+        "faq",
+        "cta"
+      ]
+    }
+  ],
+  "facts": {
+    "business_name": [
+      "John McPherson Dental"
+    ],
+    "tagline": [
+      "Your Laramie, Wyoming Dentist"
+    ],
+    "phone": [
+      "(307) 742-2328"
+    ],
+    "email": [
+      "mcphersondental@gmail.com"
+    ],
+    "address": [
+      "1255 N. 15th Street"
+    ],
+    "city": [
+      "Laramie, Wyoming"
+    ],
+    "hours": [
+      "Open Mon-Fri, 8-12 and 1-5"
+    ],
+    "practicing_since": [
+      "2004"
+    ],
+    "dentist": [
+      "Dr. John McPherson"
+    ],
+    "hygienist": [
+      "Tanna"
+    ],
+    "insurance": [
+      "Delta Dental Insurance"
+    ],
+    "children": [
+      "age 3"
+    ],
+    "offer": [
+      "free Smile Makeover consultation"
+    ],
+    "testimonial_names": [
+      "Carolyn Paulekas",
+      "Tad Meister",
+      "Tessa Satake"
+    ],
+    "archives": [
+      "June 2024",
+      "May 2024"
+    ],
+    "categories": [
+      "Dental Concepts",
+      "Preventive Care"
+    ]
+  },
+  "navigation": {
+    "header": [
+      "/",
+      "/about",
+      "/our-team",
+      "/our-office",
+      "/services",
+      "/new-patients",
+      "/testimonials",
+      "/education",
+      "/contact-us"
+    ],
+    "footer": [
+      "/about",
+      "/our-team",
+      "/our-office",
+      "/services",
+      "/new-patients",
+      "/insurance",
+      "/faq",
+      "/testimonials",
+      "/education",
+      "/contact-us",
+      "/appointments"
+    ]
+  },
+  "assets": [
+    {
+      "src": "assets/images/HappyOlderCouple2.jpg",
+      "type": "image",
+      "bytes": 117074
+    },
+    {
+      "src": "assets/images/cropped-tooth-270x270.png",
+      "type": "image",
+      "bytes": 19791
+    },
+    {
+      "src": "assets/images/cuteKid.jpg",
+      "type": "image",
+      "bytes": 118874
+    },
+    {
+      "src": "assets/images/elements2-1.png",
+      "type": "image",
+      "bytes": 1033
+    },
+    {
+      "src": "assets/images/elements2-2.png",
+      "type": "image",
+      "bytes": 1250
+    },
+    {
+      "src": "assets/images/elements2-3.png",
+      "type": "image",
+      "bytes": 924
+    },
+    {
+      "src": "assets/images/john-mcpherson-dental-Google-Search-2020-09-07-07-14-21.png",
+      "type": "image",
+      "bytes": 4426
+    },
+    {
+      "src": "assets/images/logoWhite.png",
+      "type": "image",
+      "bytes": 52433
+    },
+    {
+      "src": "assets/images/people.jpg",
+      "type": "image",
+      "bytes": 136332
+    },
+    {
+      "src": "assets/images/sterilize.jpg",
+      "type": "image",
+      "bytes": 89284
+    },
+    {
+      "src": "assets/images/waiting_room_2.jpg",
+      "type": "image",
+      "bytes": 112637
+    },
+    {
+      "src": "assets/images/xrayMachine2.jpg",
+      "type": "image",
+      "bytes": 72582
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+[content]
+
+Heading-1:
+Fillings
+
+Text-1:
+When treating a cavity, our doctors will remove the decayed portion of the tooth and fill it with another substance.
+
+Heading-2:
+Treating a cavity with care
+
+Text-2:
+Catching decay early gives you the best chance of controlling it before it gets worse. Regular cleanings and dental exams help us find small problems while they are still small.
+
+list-1:
+- We remove the decayed portion of the tooth.
+- We fill the tooth with another substance.
+- Treatment options are explained so you can make the best choice for you.
+- Personalized care with your comfort in mind.
+
+Heading-2:
+Questions about fillings?
+
+Text-3:
+Send us an email or call the office and our team will help you understand your options.
+
+faq-1:
+How often should I visit a dentist?
+You should visit the dentist at least twice a year, or more often if your dental hygienist deems it necessary.
+
+faq-2:
+What is periodontal disease?
+Periodontal or gum disease is an infection in the gum and bone that hold your teeth in place. Gum disease typically occurs when plaque builds up on the teeth and hardens, often due to poor brushing and flossing habits.
+
+related: cleanings, dental-exams-x-rays, crowns-bridges-veneers
+
+[informations]
+
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+
+[base-artefacts]
+
+- html: <article>, <h2>, <ol>, <li>, <p>, <a>
+- React: ServiceHero, StepList, BenefitGrid, FaqAccordion, RelatedServices, BookingCard
+
+[build-plan]
+
+Explain the filling process in the exact three authentic steps: remove decay, fill the tooth, choose the option that fits. Use a numbered process rail and a comfort-focused side panel. Avoid material claims, brands, or pricing.

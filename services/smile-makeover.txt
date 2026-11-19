@@ -1,0 +1,49 @@
+[content]
+
+Heading-1:
+Smile Makeover
+
+Text-1:
+You can get a free Smile Makeover consultation.
+
+Heading-2:
+A plan built around your smile
+
+Text-2:
+We do several procedures that can help with your smile, including whitening, crowns and veneers. For patients that have chipped, damaged, missing or discolored teeth, we want to help you get the beautiful smile you deserve.
+
+list-1:
+- Free Smile Makeover consultation
+- Whitening, crowns and veneers available
+- Treatment options so you can make the best choice for you
+- Personalized care with your comfort in mind
+
+Heading-2:
+Start with a conversation
+
+Text-3:
+Tell us what you would like to change about your smile. Our team will walk you through the options and help you choose what feels right.
+
+cta-1: Request your free consultation
+
+faq-1:
+Do you do cosmetic Dentistry?
+Yes! We do several procedures that can help with your smile, including whitening, crowns and veneers. You can get a free Smile Makeover consultation.
+
+related: whitening, crowns-bridges-veneers, suresmile-aligners
+
+[informations]
+
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+
+[base-artefacts]
+
+- html: <article>, <h2>, <ul>, <li>, <blockquote>, <a>
+- React: ServiceHero, ConsultationCard, OptionGrid, FaqAccordion, RelatedServices, BookingCard
+
+[build-plan]
+
+Lead with the free consultation as the page's single strong offer. Show a three-step "talk, plan, choose" path and a consultation card that links to the appointment request. Do not add before/after photos that do not exist, prices, or treatment guarantees.

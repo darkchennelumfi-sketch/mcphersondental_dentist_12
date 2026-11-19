@@ -1,0 +1,47 @@
+[content]
+
+Heading-1:
+SureSmile Aligners
+
+Text-1:
+SureSmile Aligners are one of the treatment options available at our office. Treatment options let you make the best choice for you.
+
+Heading-2:
+A clear option to discuss with your dentist
+
+Text-2:
+If you are considering aligners, start with a conversation. Our team will help you understand whether SureSmile Aligners are right for your smile and answer your questions.
+
+list-1:
+- SureSmile Aligners are available at our office.
+- Treatment options are explained so you can make the best choice.
+- Personalized care with your comfort in mind.
+- Friendly and caring staff taking care of your needs.
+
+Heading-2:
+Questions about aligners?
+
+Text-3:
+Call (307) 742-2328 or email mcphersondental@gmail.com. We are happy to help you choose the next step.
+
+faq-1:
+Do you do cosmetic Dentistry?
+Yes! We do several procedures that can help with your smile, including whitening, crowns and veneers. You can get a free Smile Makeover consultation.
+
+related: smile-makeover, crowns-bridges-veneers, cleanings
+
+[informations]
+
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+
+[base-artefacts]
+
+- html: <article>, <h2>, <ul>, <li>, <a>
+- React: ServiceHero, AlignerIntro, BenefitList, FaqAccordion, RelatedServices, BookingCard
+
+[build-plan]
+
+Keep this page intentionally simple and honest: aligners are one available option. Build a clean, airy layout with a "what to ask at your visit" panel and a strong contact card. Do not describe treatment length, pricing, or conditions that are not in the source.

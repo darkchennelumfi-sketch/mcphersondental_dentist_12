@@ -1,0 +1,49 @@
+[content]
+
+Heading-1:
+Frequently asked questions
+
+Text-1:
+Do you have questions about our processes? Or about procedures? Maybe you have questions about home care or care of children. If we don't answer your question here, please send us an email by clicking on the button below.
+
+faq-1:
+How often should I visit a dentist?
+You should visit the dentist at least twice a year, or more often if your dental hygienist deems it necessary. Getting regular cleanings & dental exams ensures the best chance of detecting early decay and disease that you may or may not feel. Catching these conditions early can help control them before they get worse.
+
+faq-2:
+How often should I brush & floss?
+You should brush your teeth at least twice a day, once in the morning and once in the evening before bed. You should also floss at least once per day.
+
+faq-3:
+What is periodontal disease?
+Periodontal or gum disease is an infection in the gum and bone that hold your teeth in place. Gum disease typically occurs when plaque builds up on the teeth and hardens, often due to poor brushing and flossing habits. The early stage of periodontal disease is when the gums become red and swollen, known as gingivitis. As the disease progresses, the gums can begin to bleed and gum recession will occur and eventually tooth loss.
+
+faq-4:
+Do you do cosmetic Dentistry?
+Yes! We do several procedures that can help with your smile, including whitening, crowns and veneers. You can get a free Smile Makeover consultation.
+
+faq-5:
+What insurance do you take?
+Currently, we are providers for Delta Dental Insurance. If you have different insurance, we are happy to submit your bill to them. Contact us for more information.
+
+faq-6:
+Do you see children?
+We sure do! We love kids. We usually start seeing children at age 3. We want your kids to have a positive dental experience, so we start with a "happy visit" where we introduce them to their dentist and dental hygienist. A "no pressure" first appointment. If they are loving the experience, we will proceed with cleaning and polishing.
+
+cta-1: Ask Us A Question
+
+[informations]
+
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+
+[base-artefacts]
+
+- html: <h2>, <h3>, <p>, <a>, <blockquote>
+- React: PageHero, FaqAccordion, AskCta, ContactStrip
+
+[build-plan]
+
+Build the FAQ hub with a large accordion grouped into Care, Cosmetic, Insurance, and Children. Add a search/filter field, an "ask us" card that links to contact, and a compact contact strip. Never paraphrase or shorten the six answers; they are the source of truth.

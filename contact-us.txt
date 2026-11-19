@@ -1,0 +1,47 @@
+[content]
+
+Heading-1:
+Contact us
+
+Text-1:
+We are happy to answer your questions and help you schedule a visit. Call, email, or send us a message below.
+
+form-1:
+Email Address
+Full Name
+Phone Number
+Message
+button: Send Message
+
+Heading-2:
+Visit us
+
+Text-2:
+1255 N. 15th Street, Laramie, Wyoming
+Open Mon-Fri, 8-12 and 1-5
+Phone: (307) 742-2328
+Email: mcphersondental@gmail.com
+
+cta-1: Request An Appointment
+link-1: Get directions
+
+[informations]
+
+business_name: John McPherson Dental
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street
+city: Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+facebook: https://www.facebook.com/JohnRMcPhersonDDS
+instagram: https://www.instagram.com/drjohnmcpherson/
+linkedin: https://www.linkedin.com/company/john-r.-mcpherson-d.d.s.-p.c.
+
+[base-artefacts]
+
+- html: <form>, <label>, <input>, <textarea>, <button>, <address>, <a>
+- React: PageHero, ContactForm, ContactInfoPanel, MapCard, SocialLinks
+
+[build-plan]
+
+Create a contact page with a two-column layout: an accessible React Hook Form + Zod form on one side and a visit card with phone, email, address, hours and social links on the other. Use the exact old form labels (Email Address, Full Name, Phone Number, Message). Show inline field errors and a clear success state. No invented map coordinates; use the street address and a directions link.

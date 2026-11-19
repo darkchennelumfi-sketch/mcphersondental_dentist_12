@@ -1,0 +1,48 @@
+[content]
+
+Heading-1:
+Extractions
+
+Text-1:
+A dental extraction is a procedure to remove a tooth from the mouth. This is most commonly required if a tooth is damaged beyond repair.
+
+Heading-2:
+When an extraction may be needed
+
+list-1:
+- A tooth is damaged beyond repair.
+- The tooth needs to be removed from the mouth.
+- Our team will explain the procedure and your options.
+- Personalized care with your comfort in mind.
+
+Heading-2:
+What happens next
+
+Text-2:
+Our team is dedicated to providing excellent patient-centered dentistry in a caring and professional manner. If you have questions about an extraction, call (307) 742-2328 or email mcphersondental@gmail.com.
+
+faq-1:
+How often should I visit a dentist?
+You should visit the dentist at least twice a year, or more often if your dental hygienist deems it necessary. Getting regular cleanings & dental exams ensures the best chance of detecting early decay and disease.
+
+faq-2:
+What is periodontal disease?
+Periodontal or gum disease is an infection in the gum and bone that hold your teeth in place. As the disease progresses, the gums can begin to bleed and gum recession will occur and eventually tooth loss.
+
+related: fillings, crowns-bridges-veneers, dental-exams-x-rays
+
+[informations]
+
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+
+[base-artefacts]
+
+- html: <article>, <h2>, <ul>, <li>, <p>, <a>
+- React: ServiceHero, WhenPanel, AftercareCta, FaqAccordion, RelatedServices, BookingCard
+
+[build-plan]
+
+Keep the tone reassuring and direct. Use one large definition panel for the procedure, a "when it may be needed" list, and a prominent call-the-office card. Do not add aftercare instructions, sedation options, or recovery timelines that are not in the source.

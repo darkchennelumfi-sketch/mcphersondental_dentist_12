@@ -1,0 +1,64 @@
+[content]
+
+Heading-1:
+Dental services in Laramie
+
+Text-1:
+We provide personalized care and several dental treatment options with your comfort in mind.
+
+service-1:
+Cleanings
+Our hygienists are the best in town. You'll love that "fresh from the dentist" feeling!
+
+service-2:
+Dental Exams & X-Rays
+Regular cleanings & dental exams give you the best chance of detecting early decay and disease, including conditions you may not feel. Our equipment is optimized for diagnosis and long-lasting treatment.
+
+service-3:
+Fillings
+When treating a cavity, our doctors will remove the decayed portion of the tooth and fill it with another substance.
+
+service-4:
+Extractions
+A dental extraction is a procedure to remove a tooth from the mouth. This is most commonly required if a tooth is damaged beyond repair.
+
+service-5:
+Crowns, Bridges & Veneers
+For patients that have chipped, damaged, missing or discolored teeth, we want to help you get the beautiful smile you deserve.
+
+service-6:
+Whitening
+Whitening is one of several procedures that can help with your smile.
+
+service-7:
+Smile Makeover
+You can get a free Smile Makeover consultation. Several procedures can help with your smile, including whitening, crowns and veneers.
+
+service-8:
+SureSmile Aligners
+SureSmile Aligners are one of the treatment options available at our office. Treatment options let you make the best choice for you.
+
+Heading-2:
+Not sure where to start?
+
+Text-2:
+Tell us what is on your mind and our team will help you choose the right next step. Every treatment plan is built around your comfort.
+
+cta-1: Request An Appointment
+cta-2: Ask Us A Question
+
+[informations]
+
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+
+[base-artefacts]
+
+- html: <h2>, <article>, <ul>, <li>, <a>, <img>
+- React: PageHero, ServiceFilter, ServiceCard, CategoryPills, CtaBand
+
+[build-plan]
+
+Design a filterable service directory (All, Preventive, Restorative, Cosmetic, Orthodontics) with cards that link to each detail page. Keep the four authentic long descriptions and reuse only documented language for the others. Add a "not sure where to start" helper panel that routes to contact and appointment pages.

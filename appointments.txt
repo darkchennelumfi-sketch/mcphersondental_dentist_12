@@ -1,0 +1,49 @@
+[content]
+
+Heading-1:
+Request an appointment
+
+Text-1:
+Schedule your visit today! Start seeing our team of excellent dental professionals. We look forward to providing years of service.
+
+form-1:
+Step 1 — What brings you in?
+- New patient visit
+- Cleaning & exam
+- Existing treatment
+- Something else
+
+Step 2 — Preferred time
+- Morning (8-12)
+- Afternoon (1-5)
+- Day of the week: Monday to Friday
+
+Step 3 — Your details
+- Full Name
+- Email Address
+- Phone Number
+- Message
+
+button: Send Request
+
+Text-2:
+Prefer to talk with us? Call (307) 742-2328 or email mcphersondental@gmail.com. We are open Mon-Fri, 8-12 and 1-5.
+
+external-1: https://www.smilereminder.com/sr/schedule/anon.do?id=77f41c0763e407dc
+
+[informations]
+
+phone: (307) 742-2328
+email: mcphersondental@gmail.com
+address: 1255 N. 15th Street, Laramie, Wyoming
+operating_hours: Open Mon-Fri, 8-12 and 1-5
+scheduling: https://www.smilereminder.com/sr/schedule/anon.do?id=77f41c0763e407dc
+
+[base-artefacts]
+
+- html: <form>, <fieldset>, <legend>, <label>, <input>, <textarea>, <button>
+- React: PageHero, MultiStepForm, ProgressIndicator, SuccessPanel, ContactFallback
+
+[build-plan]
+
+Replace the old external scheduler jump with a calm three-step in-site request flow (visit reason, preferred time, details) with a visible progress indicator, Zod validation at each step, back/next controls, and a success state. Keep the old SmileReminder link as a secondary "use the scheduling portal" option. No backend; make the success state honest.
